@@ -1,0 +1,13 @@
+# ambiente virtual e caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# segredos nunca vao para o repositorio
+.env
+*.env
+
+# saidas de terminal vao como anexo no AVA, nao para o repositorio
+evidencias/
