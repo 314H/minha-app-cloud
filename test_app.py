@@ -1,7 +1,7 @@
 from app import app
 
 # Regra de autenticidade: aluno_id com os 4 ultimos digitos da matricula
-ALUNO_ESPERADO = "aluno-0000"  # falha proposital: valor do modelo da apostila
+ALUNO_ESPERADO = "aluno-7878"
 
 
 def test_health_endpoint():
